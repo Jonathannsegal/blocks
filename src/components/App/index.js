@@ -1,5 +1,5 @@
 import React from "react";
-import { compose } from "recompose";
+import { compose } from "redux";
 import withAuthentication from "../Session/withAuthentication";
 import withAuthorization from "../Session/withAuthorization";
 import ifAuthorized from "../Session/ifAuthorized";

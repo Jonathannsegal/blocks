@@ -1,7 +1,7 @@
 import { Component } from 'react';
 import ReactMapGL, { Marker, FullscreenControl, GeolocateControl } from 'react-map-gl';
 import dynamic from 'next/dynamic';
-const Lottie = dynamic(() => import('react-lottie'), { ssr: false });
+const Lottie = dynamic(() => import('../Animation'), { ssr: false });
 import * as pencil from '../../db/pencil.json'
 import * as trash from '../../db/trash.json'
 import * as resize from '../../db/resize.json'

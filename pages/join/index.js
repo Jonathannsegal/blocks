@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import dynamic from 'next/dynamic';
 
-const Lottie = dynamic(() => import('react-lottie'), { ssr: false });
+const Lottie = dynamic(() => import('../../src/components/Animation'), { ssr: false });
 import Map from '../../src/components/Stats/Map'
 import { useDispatch, useSelector } from 'react-redux'
 import { db } from "../../src/firebase";

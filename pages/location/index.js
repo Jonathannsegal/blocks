@@ -1,5 +1,5 @@
 import React from 'react';
-import { geolocated } from 'react-geolocated';
+import { geolocated } from '../../src/lib/geolocated';
 import { RefreshTime } from '../../src/constants'
 
 class Location extends React.Component {
