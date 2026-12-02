@@ -1,15 +1,15 @@
 {
-	"version": 2,
-	"name": "Blocks",
-	"installCommand": "yarn install --frozen-lockfile --ignore-optional",
-	"routes": [
-		{
-			"src": "^/service-worker.js$",
-			"dest": "/_next/static/service-worker.js",
-			"headers": {
-				"cache-control": "public, max-age=43200, immutable",
-				"Service-Worker-Allowed": "/"
-			}
-		}
-	]
+  "version": 2,
+  "name": "Blocks",
+  "installCommand": "npm ci --legacy-peer-deps",
+  "routes": [
+    {
+      "src": "^/service-worker.js$",
+      "dest": "/_next/static/service-worker.js",
+      "headers": {
+        "cache-control": "public, max-age=43200, immutable",
+        "Service-Worker-Allowed": "/"
+      }
+    }
+  ]
 }
