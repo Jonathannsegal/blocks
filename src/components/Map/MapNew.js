@@ -1,8 +1,8 @@
 import { Component } from 'react';
 import ReactMapGL, { FlyToInterpolator, Marker, Layer, Source } from 'react-map-gl';
-import { geolocated } from 'react-geolocated';
+import { geolocated } from '../../lib/geolocated';
 import dynamic from 'next/dynamic';
-const Lottie = dynamic(() => import('react-lottie'), { ssr: false });
+const Lottie = dynamic(() => import('../Animation'), { ssr: false });
 import * as locationdot from '../../db/locationdot.json'
 import ErrorScreen from '../../errors/ErrorScreen';
 import MapOverlay from './MapOverlay';

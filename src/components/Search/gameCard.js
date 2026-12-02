@@ -1,6 +1,6 @@
 import React, { Component } from 'react';
 import dynamic from 'next/dynamic';
-const Lottie = dynamic(() => import('react-lottie'), { ssr: false });
+const Lottie = dynamic(() => import('../Animation'), { ssr: false });
 import * as playbutton from '../../db/playbutton.json'
 import {
     Panel,

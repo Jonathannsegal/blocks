@@ -1,6 +1,6 @@
 import { Component } from 'react';
 import dynamic from 'next/dynamic';
-const Lottie = dynamic(() => import('react-lottie'), { ssr: false });
+const Lottie = dynamic(() => import('../components/Animation'), { ssr: false });
 import { Content, FlexboxGrid, Button } from 'rsuite';
 import * as nolocation from '../../src/db/nolocation.json'
 

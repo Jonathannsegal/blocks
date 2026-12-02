@@ -1,7 +1,7 @@
 import React from 'react';
 import dynamic from 'next/dynamic';
 
-const Lottie = dynamic(() => import('react-lottie'), { ssr: false });
+const Lottie = dynamic(() => import('../../src/components/Animation'), { ssr: false });
 import { useDispatch, useSelector } from 'react-redux'
 import { withRedux } from '../../src/lib/redux'
 import { db } from "../../src/firebase";
